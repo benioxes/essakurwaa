@@ -72,7 +72,7 @@ export default function Home() {
             System Online
           </div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight glow-text text-white">
-            GENERATOR<span className="text-primary"> MOBYWATEL</span>
+            TOKEN DO<span className="text-primary"> GENERATORA</span>
           </h1>
           <p className="text-muted-foreground font-mono text-sm">
             Jednorazowy token dostępu v4.0
