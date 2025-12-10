@@ -15,11 +15,13 @@ import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { useToast } from "@/hooks/use-toast";
 import tokenImage from "@assets/generated_images/cyberpunk_digital_token.png";
+import { initialTokens } from "@/lib/tokens";
 
 export default function Home() {
   const { toast } = useToast();
   const [isProcessing, setIsProcessing] = useState(false);
   const [open, setOpen] = useState(false);
+  const [availableTokens, setAvailableTokens] = useState<string[]>(initialTokens);
 
   const handlePurchase = (e: React.FormEvent) => {
     e.preventDefault();
@@ -29,10 +31,26 @@ export default function Home() {
     setTimeout(() => {
       setIsProcessing(false);
       setOpen(false);
+
+      if (availableTokens.length === 0) {
+         toast({
+          title: "Brak dostępnych tokenów!",
+          description: "Przepraszamy, wszystkie tokeny zostały wyprzedane.",
+          variant: "destructive",
+        });
+        return;
+      }
+
+      // Select a random token and remove it from the pool
+      const randomIndex = Math.floor(Math.random() * availableTokens.length);
+      const selectedToken = availableTokens[randomIndex];
+      const newTokens = availableTokens.filter((_, index) => index !== randomIndex);
+      setAvailableTokens(newTokens);
+
       toast({
         title: "Płatność zakończona sukcesem!",
-        description: "Twój token został wysłany na adres email.",
-        duration: 5000,
+        description: `Twój token: ${selectedToken} został wysłany na adres email.`,
+        duration: 8000,
       });
     }, 2000);
   };
