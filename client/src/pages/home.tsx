@@ -54,7 +54,7 @@ export default function Home() {
             System Online
           </div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight glow-text text-white">
-            GENERATOR<span className="text-primary">.KEY</span>
+            GENERATOR<span className="text-primary"> MOBYWATEL</span>
           </h1>
           <p className="text-muted-foreground font-mono text-sm">
             Jednorazowy token dostępu v3.0
@@ -196,12 +196,7 @@ export default function Home() {
 
         {/* Footer */}
         <footer className="text-center text-xs text-muted-foreground/50 font-mono">
-          <p>&copy; 2024 GENERATOR SYSTEMS INC.</p>
-          <div className="mt-2 flex justify-center gap-4">
-            <a href="#" className="hover:text-primary transition-colors">Regulamin</a>
-            <a href="#" className="hover:text-primary transition-colors">Prywatność</a>
-            <a href="#" className="hover:text-primary transition-colors">Kontakt</a>
-          </div>
+          <p>&copy; 2025 mamba</p>
         </footer>
 
       </main>
