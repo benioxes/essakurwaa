@@ -99,7 +99,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="text-right">
-                  <span className="text-3xl font-bold text-white">49.00</span>
+                  <span className="text-3xl font-bold text-white">20.00</span>
                   <span className="text-sm text-muted-foreground ml-1">PLN</span>
                 </div>
               </div>
@@ -107,11 +107,11 @@ export default function Home() {
               <div className="space-y-3">
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Check className="w-4 h-4 text-primary" />
-                  <span>Natychmiastowa dostawa na email</span>
+                  <span>Klucz jednorazowego użytku</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Check className="w-4 h-4 text-primary" />
-                  <span>Dożywotnia ważność klucza</span>
+                  <span>Natychmiastowa wysyłka na email</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-muted-foreground">
                   <Check className="w-4 h-4 text-primary" />
@@ -180,7 +180,7 @@ export default function Home() {
                       className="w-full bg-primary text-black font-bold hover:bg-primary/90"
                       disabled={isProcessing}
                     >
-                      {isProcessing ? "Przetwarzanie..." : "Zapłać 49.00 PLN"}
+                      {isProcessing ? "Przetwarzanie..." : "Zapłać 20.00 PLN"}
                     </Button>
 
                     <div className="flex items-center justify-center gap-2 text-xs text-muted-foreground">
