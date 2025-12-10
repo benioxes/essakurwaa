@@ -57,7 +57,7 @@ export default function Home() {
             GENERATOR<span className="text-primary"> MOBYWATEL</span>
           </h1>
           <p className="text-muted-foreground font-mono text-sm">
-            Jednorazowy token dostępu v3.0
+            Jednorazowy token dostępu v4.0
           </p>
         </div>
 
